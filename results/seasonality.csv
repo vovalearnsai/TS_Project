@@ -1,0 +1,11 @@
+series_id,seasonality_strength,seasonality_group
+item_8,0.62,strong
+item_10,0.6121,strong
+item_2,0.5938,strong
+item_7,0.5815,strong
+item_6,0.5589,strong
+item_9,0.5302,weak
+item_3,0.473,weak
+item_1,0.426,weak
+item_4,0.4052,weak
+item_5,0.357,weak
